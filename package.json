@@ -1,0 +1,40 @@
+{
+  "name": "@kitsune-agent/sensei",
+  "version": "1.0.0",
+  "description": "Is your codebase ready for AI? Codebase AI-agent readiness scorer. Zero AI, pure static analysis.",
+  "type": "module",
+  "bin": {
+    "sensei": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "codebase",
+    "scorer",
+    "linter",
+    "readiness",
+    "static-analysis",
+    "developer-tools"
+  ],
+  "author": "kitsune-agent",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
